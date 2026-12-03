@@ -1,0 +1,723 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOKBORU: THE POWER — Main Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="69f7588bb1aa702e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold': '#C89B3C',
+        'gold-bright': '#F0BF5C',
+        'gold-dim': '#7B5900',
+        'royal-blue': '#102347',
+        'royal-blue-deep': '#051A3E',
+        'stone-dark': '#171C24',
+        'stone-mid': '#252A33',
+        'stone-border': '#44464E',
+        'success': '#2E7D32',
+        'on-success': '#FFFFFF',
+        'warning': '#B58A2C',
+        'on-warning': '#2A2A2A',
+        'danger': '#BA1A1A',
+        'on-danger': '#FFFFFF',
+        'light-primary': '#000D2A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#102347',
+        'light-on-primary-container': '#D9E2FF',
+        'light-secondary': '#7B5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCCA66',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#1C0A00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3B1C00',
+        'light-on-tertiary-container': '#FFDCC3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#171C24',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D6DAE6',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3FF',
+        'light-surface-container': '#EAEEFA',
+        'light-surface-container-high': '#E4E8F4',
+        'light-surface-container-highest': '#DEE2EE',
+        'light-on-surface': '#171C24',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#44464E',
+        'light-outline': '#75777F',
+        'light-outline-variant': '#C5C6CF',
+        'light-inverse-surface': '#2C313A',
+        'light-inverse-on-surface': '#ECF1FD',
+        'light-inverse-primary': '#B5C6F3',
+        'dark-primary': '#B5C6F3',
+        'dark-on-primary': '#051A3E',
+        'dark-primary-container': '#102347',
+        'dark-on-primary-container': '#D9E2FF',
+        'dark-secondary': '#F0BF5C',
+        'dark-on-secondary': '#261900',
+        'dark-secondary-container': '#5D4200',
+        'dark-on-secondary-container': '#FFEFD6',
+        'dark-tertiary': '#F3BB8F',
+        'dark-on-tertiary': '#2F1500',
+        'dark-tertiary-container': '#4A2807',
+        'dark-on-tertiary-container': '#FFDCC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F141C',
+        'dark-on-background': '#DEE2EE',
+        'dark-surface': '#0F141C',
+        'dark-surface-dim': '#090E16',
+        'dark-surface-bright': '#343943',
+        'dark-surface-container-lowest': '#090E16',
+        'dark-surface-container-low': '#171C24',
+        'dark-surface-container': '#1B2028',
+        'dark-surface-container-high': '#252A33',
+        'dark-surface-container-highest': '#30353E',
+        'dark-on-surface': '#DEE2EE',
+        'dark-surface-variant': '#44464E',
+        'dark-on-surface-variant': '#C5C6CF',
+        'dark-outline': '#8F9099',
+        'dark-outline-variant': '#44464E',
+        'dark-inverse-surface': '#DEE2EE',
+        'dark-inverse-on-surface': '#171C24',
+        'dark-inverse-primary': '#102347',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Alegreya"', 'sans-serif'],
+        'headline': ['"Alegreya"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0.75px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['20px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;800&amp;family=Recursive:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+
+  <div class="relative min-h-screen w-full flex flex-col justify-between overflow-x-hidden bg-dark-surface">
+    <!-- Background Fortress Artwork + Scrim -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNvB51AZDT8I6du3oFFPb9X6iSaolvSGxzYF6sLwOzhKT7zhP0YimoxEsRRrPl6CWlODTkNah32N91l5CpaDbV1TmrMTzcQ-DjQh4jurpiV7IRy3vWTWnt1Pxwx2I5sCQ9Z755y4H6Z5UaQNPOpWaxUc2QPqL8gS53IxVV7xaQdD6Qa8B4CkFN0l7xyIUcUfItKSV7WX8kyr28mSkYCu5KCD4h-nnOARHvsmvYvGO9916yHPEWJRELxrRZ" alt="Medieval Ottoman mountain fortress at twilight" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" data-stitch-original-src="4278f7426ec0a681===../../images/fortress_hero_bg.jpg">
+    <div class="absolute inset-0 bg-gradient-to-r from-dark-surface-dim/95 via-royal-blue-deep/80 to-dark-surface-dim/60 pointer-events-none"></div>
+
+    <!-- Top Imperial Bar -->
+    <header class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-dark-surface-container/90 border border-dark-outline-variant">
+        <span class="material-symbols-outlined text-gold-bright">shield</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface">Imperial Garrison • v2.0</span>
+      </div>
+
+      <nav aria-label="Quick navigation" class="flex flex-wrap items-center gap-gutter-sm">
+        <button id="open-commander-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container/90 border border-dark-outline-variant hover:border-gold text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-gold">military_tech</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Osman Ghazi</span>
+        </button>
+        <button id="open-research-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container/90 border border-dark-outline-variant hover:border-gold text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-gold">science</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Research</span>
+        </button>
+        <button id="open-achievements-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container/90 border border-dark-outline-variant hover:border-gold text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-gold">emoji_events</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Honors</span>
+        </button>
+        <a href="../tower-selection/TowerSelection.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container/90 border border-dark-outline-variant hover:border-gold text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-gold">castle</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Armory</span>
+        </a>
+        <a href="../level-selection/LevelSelection.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-dark-surface-container/90 border border-dark-outline-variant hover:border-gold text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-gold">map</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Campaign</span>
+        </a>
+      </nav>
+    </header>
+
+    <!-- Main Hero & Command Column -->
+    <main class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <section class="lg:col-span-7 flex flex-col gap-gutter-lg">
+        <!-- Crest & Title Lockup -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-royal-blue border border-gold">
+            <span class="material-symbols-outlined text-gold-bright" style="font-variation-settings: &#39;FILL&#39; 1;">military_tech</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-gold-bright">Ottoman Siege Strategy</span>
+          </div>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-gold-bright drop-shadow-lg tracking-wider">GOKBORU: THE POWER</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface max-w-prose text-pretty">Lead Osman Ghazi and five historic Anatolian bastions. Fortify mountain passes, command bronze bombards, and hold the frontier against relentless siege waves.</p>
+        </div>
+
+        <!-- Primary Menu Buttons -->
+        <div class="flex flex-col items-stretch gap-gutter-md max-w-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../level-selection/LevelSelection.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-gold text-dark-on-secondary border border-gold-bright shadow-xl hover:bg-gold-bright active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-bright transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">swords</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase tracking-widest">Play Campaign</span>
+          </a>
+
+          <div class="grid grid-cols-2 gap-gutter-md w-full">
+            <!-- COMPONENT: button-secondary -->
+            <button id="open-settings-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-royal-blue text-dark-on-primary-container border border-gold hover:bg-dark-surface-container-high active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined" aria-hidden="true">tune</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Settings</span>
+            </button>
+
+            <!-- COMPONENT: button-secondary -->
+            <button id="open-credits-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-royal-blue text-dark-on-primary-container border border-gold hover:bg-dark-surface-container-high active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined" aria-hidden="true">history_edu</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Credits</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Hero Commander + Active Campaign Summary Plaque -->
+      <aside class="lg:col-span-5 flex flex-col gap-gutter-md">
+        <!-- Osman Ghazi Commander Strip -->
+        <div class="bg-dark-surface-container border border-gold rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md shadow-xl">
+          <div class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiXE7zaSqfHqyuM0onorMWTnF60Z9KzZh4WSHbvFqkC8m-PCQCJYCULgRO1Vnzn2TgS9Vx-WmyVFX_sCEuoL30WhJtgHbdCaU0wgYWgLpfYxOyxjeJI8VlNsL3yQnU0OHfuHLr9mvQUAhwgFVUEzeMp0A0xffgMjsmwzl5DMSCxacVtedkOp-5oClo5DppQTk_1BP4EpSaHnTRTVyGMLpiu2umKPhYiUkGhDABqXgw1aIGNosv" alt="Osman Ghazi Hero Commander" class="w-16 h-16 rounded-lg object-cover border-2 border-gold-bright shrink-0" data-stitch-original-src="be5908e8a5868f8e===../../images/osman_ghazi.jpg">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-gold">Hero Commander</span>
+              <h2 data-design-text-token="title-lg" class="font-headline text-headline-md text-gold-bright">Osman Ghazi</h2>
+              <p id="hero-rank-label" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">Rank I • +12% Aura</p>
+            </div>
+          </div>
+          <button id="inspect-hero-btn" type="button" class="shrink-0 px-gutter-md py-gutter-xs rounded bg-royal-blue text-gold-bright border border-gold hover:bg-dark-surface-container-high font-label text-label-sm uppercase transition-colors">
+            Profile
+          </button>
+        </div>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-dark-surface-container border border-gold rounded-lg overflow-hidden shadow-2xl flex flex-col">
+          <header class="p-gutter-lg border-b border-dark-outline-variant bg-royal-blue flex items-center justify-between gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-headline-md text-gold-bright">Active Frontier</h2>
+              <p id="menu-frontier-label" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container text-balance">Karacahisa Pass • Ch. I</p>
+            </div>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="shrink-0 inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container text-gold-bright border border-gold tabular-nums">
+              <span id="menu-stars" data-design-text-token="label-sm" class="font-mono text-label-sm">0 / 15</span>
+            </span>
+          </header>
+
+          <div class="p-gutter-lg grid grid-cols-3 gap-gutter-md border-b border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant">Treasury</span>
+              <span id="menu-treasury" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-gold-bright tabular-nums">300</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant">Unlocked</span>
+              <span id="menu-levels-unlocked" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">1 / 5</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-dark-on-surface-variant">Honors</span>
+              <span id="menu-achievements-count" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-dark-on-surface tabular-nums">0 / 6</span>
+            </div>
+          </div>
+
+          <footer class="p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+            <a href="../tower-selection/TowerSelection.html" class="font-label text-label-lg text-gold-bright hover:underline inline-flex items-center gap-gutter-xs shrink-0">
+              <span class="material-symbols-outlined">fort</span>
+              <span data-design-text-token="label-lg">Armory</span>
+            </a>
+            <a id="resume-battle-btn" href="../gameplay/Gameplay.html" class="shrink-0 px-gutter-md py-gutter-sm rounded bg-gold text-dark-on-secondary border border-gold-bright hover:bg-gold-bright transition-colors duration-state-change">
+              <span id="resume-battle-label" data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Start Battle</span>
+            </a>
+          </footer>
+        </article>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md md:px-gutter-xl pb-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md text-dark-on-surface-variant">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">© 1288–1453 Imperial Tactical Archives • Gokboru Interactive</span>
+      <span id="saved-battle-status" data-design-text-token="label-sm" class="font-label text-label-sm text-gold">No suspended battle</span>
+    </footer>
+  </div>
+
+  <!-- Settings Modal -->
+  <dialog id="settings-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="settings-title" class="bg-dark-surface-container text-dark-on-surface border border-gold rounded-lg shadow-2xl p-0 max-w-md w-full backdrop:bg-dark-surface-dim/80">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-dark-outline-variant bg-royal-blue">
+      <div>
+        <h2 id="settings-title" data-design-text-token="title-lg" class="font-headline text-headline-md text-gold-bright">Imperial Settings</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">Audio, tactical overlays, and save data.</p>
+      </div>
+      <button type="button" data-close-dialog="settings-dialog" aria-label="Close settings" class="p-gutter-xs rounded text-dark-on-primary-container hover:text-gold-bright">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </header>
+    <div class="p-gutter-lg flex flex-col gap-gutter-md">
+      <label class="flex items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Sound Effects Enabled</span>
+        <input id="setting-sfx-enabled" type="checkbox" checked class="rounded bg-dark-surface-container-high border-gold text-gold focus:ring-gold">
+      </label>
+      <label class="flex items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">SFX Volume</span>
+        <input id="setting-sfx-volume" type="range" min="0" max="100" value="80" class="accent-gold">
+      </label>
+      <label class="flex items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Always Show Range Rings</span>
+        <input id="setting-show-ranges" type="checkbox" checked class="rounded bg-dark-surface-container-high border-gold text-gold focus:ring-gold">
+      </label>
+      <div class="pt-gutter-sm border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-dark-error">Campaign Save Data</span>
+        <button id="reset-save-btn" type="button" class="px-gutter-md py-gutter-xs rounded bg-danger text-on-danger font-label text-label-sm uppercase hover:opacity-90">Reset Progress</button>
+      </div>
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm p-gutter-lg pt-0">
+      <button id="save-settings-btn" type="button" class="px-gutter-md py-gutter-sm rounded bg-gold text-dark-on-secondary border border-gold-bright hover:bg-gold-bright">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Save Settings</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Credits Modal -->
+  <dialog id="credits-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="credits-title" class="bg-dark-surface-container text-dark-on-surface border border-gold rounded-lg shadow-2xl p-0 max-w-md w-full backdrop:bg-dark-surface-dim/80">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-dark-outline-variant bg-royal-blue">
+      <div>
+        <h2 id="credits-title" data-design-text-token="title-lg" class="font-headline text-headline-md text-gold-bright">Royal Guild Credits</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-primary-container">Artisans of GOKBORU: THE POWER</p>
+      </div>
+      <button type="button" data-close-dialog="credits-dialog" aria-label="Close credits" class="p-gutter-xs rounded text-dark-on-primary-container hover:text-gold-bright">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </header>
+    <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+      <div class="flex justify-between border-b border-dark-outline-variant pb-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">Direction &amp; Strategy</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-gold-bright">Gokboru Studio</span>
+      </div>
+      <div class="flex justify-between border-b border-dark-outline-variant pb-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">Historical Inspiration</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Anatolian Beylik Chronicles</span>
+      </div>
+      <div class="flex justify-between">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">Audio Synthesis</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface">Imperial WebAudio Engine</span>
+      </div>
+    </div>
+    <footer class="flex items-center justify-end p-gutter-lg pt-0">
+      <button type="button" data-close-dialog="credits-dialog" class="px-gutter-md py-gutter-sm rounded bg-royal-blue text-dark-on-primary-container border border-gold hover:bg-dark-surface-container-high">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Close</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Osman Ghazi Commander Modal -->
+  <dialog id="commander-dialog" aria-labelledby="commander-title" class="bg-dark-surface-container text-dark-on-surface border border-gold rounded-lg shadow-2xl p-0 max-w-lg w-full backdrop:bg-dark-surface-dim/80">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-dark-outline-variant bg-royal-blue">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiXE7zaSqfHqyuM0onorMWTnF60Z9KzZh4WSHbvFqkC8m-PCQCJYCULgRO1Vnzn2TgS9Vx-WmyVFX_sCEuoL30WhJtgHbdCaU0wgYWgLpfYxOyxjeJI8VlNsL3yQnU0OHfuHLr9mvQUAhwgFVUEzeMp0A0xffgMjsmwzl5DMSCxacVtedkOp-5oClo5DppQTk_1BP4EpSaHnTRTVyGMLpiu2umKPhYiUkGhDABqXgw1aIGNosv" alt="Osman Ghazi" class="w-14 h-14 rounded-lg object-cover border border-gold-bright" data-stitch-original-src="be5908e8a5868f8e===../../images/osman_ghazi.jpg">
+        <div>
+          <h2 id="commander-title" class="font-headline text-headline-md text-gold-bright">Osman Ghazi</h2>
+          <p id="modal-hero-subtitle" class="font-body text-body-md text-dark-on-primary-container">Commander of the Frontier • Rank I</p>
+        </div>
+      </div>
+      <button type="button" data-close-dialog="commander-dialog" aria-label="Close commander profile" class="p-gutter-xs rounded text-dark-on-primary-container hover:text-gold-bright">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </header>
+    <div class="p-gutter-lg flex flex-col gap-gutter-md">
+      <p class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+        Founder of the frontier beylik, Osman Ghazi rides directly onto the battlefield to rally nearby garrisons. His presence sharpens tower aim and his War Banner inspires rapid volleys during critical siege waves.
+      </p>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <div class="p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <span class="font-label text-label-sm uppercase text-dark-on-surface-variant block">Leadership Aura</span>
+          <span id="modal-hero-aura" class="font-mono text-mono-lg text-gold-bright tabular-nums">+12% DMG</span>
+        </div>
+        <div class="p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant">
+          <span class="font-label text-label-sm uppercase text-dark-on-surface-variant block">Special Ability</span>
+          <span class="font-title text-title-md text-dark-on-surface">Gazi&#39;s Banner</span>
+        </div>
+      </div>
+      <div class="p-gutter-md rounded bg-dark-surface-container-low border border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+        <div>
+          <span class="font-label text-label-sm uppercase text-gold block">Train Commander</span>
+          <span id="hero-train-desc" class="font-body text-body-md text-dark-on-surface-variant">Advance to Rank II (+18% Aura, stronger Banner)</span>
+        </div>
+        <button id="train-hero-btn" type="button" class="shrink-0 px-gutter-md py-gutter-sm rounded bg-gold text-dark-on-secondary border border-gold-bright hover:bg-gold-bright font-label text-label-sm uppercase">
+          Train (200g)
+        </button>
+      </div>
+    </div>
+    <footer class="flex items-center justify-end p-gutter-lg pt-0">
+      <button type="button" data-close-dialog="commander-dialog" class="px-gutter-md py-gutter-sm rounded bg-royal-blue text-dark-on-primary-container border border-gold">
+        <span class="font-label text-label-lg uppercase">Close</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Research & Technology Tree Modal -->
+  <dialog id="research-dialog" aria-labelledby="research-title" class="bg-dark-surface-container text-dark-on-surface border border-gold rounded-lg shadow-2xl p-0 max-w-2xl w-full backdrop:bg-dark-surface-dim/80">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-dark-outline-variant bg-royal-blue">
+      <div>
+        <h2 id="research-title" class="font-headline text-headline-md text-gold-bright">Imperial Research &amp; Technology</h2>
+        <p class="font-body text-body-md text-dark-on-primary-container">Spend Treasury Gold to permanently empower your army.</p>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span id="research-treasury" class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container border border-gold font-mono text-mono-md text-gold-bright tabular-nums">300g</span>
+        <button type="button" data-close-dialog="research-dialog" aria-label="Close research" class="p-gutter-xs rounded text-dark-on-primary-container hover:text-gold-bright">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+    </header>
+    <div id="research-list" class="p-gutter-lg grid grid-cols-1 sm:grid-cols-2 gap-gutter-md"></div>
+    <footer class="flex items-center justify-end p-gutter-lg pt-0">
+      <button type="button" data-close-dialog="research-dialog" class="px-gutter-md py-gutter-sm rounded bg-royal-blue text-dark-on-primary-container border border-gold">
+        <span class="font-label text-label-lg uppercase">Done</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Achievements Modal -->
+  <dialog id="achievements-dialog" aria-labelledby="achievements-title" class="bg-dark-surface-container text-dark-on-surface border border-gold rounded-lg shadow-2xl p-0 max-w-2xl w-full backdrop:bg-dark-surface-dim/80">
+    <header class="flex items-start justify-between gap-gutter-md p-gutter-lg border-b border-dark-outline-variant bg-royal-blue">
+      <div>
+        <h2 id="achievements-title" class="font-headline text-headline-md text-gold-bright">Imperial Honors &amp; Achievements</h2>
+        <p class="font-body text-body-md text-dark-on-primary-container">Earn treasury rewards through strategic mastery.</p>
+      </div>
+      <button type="button" data-close-dialog="achievements-dialog" aria-label="Close achievements" class="p-gutter-xs rounded text-dark-on-primary-container hover:text-gold-bright">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </header>
+    <div id="achievements-list" class="p-gutter-lg grid grid-cols-1 sm:grid-cols-2 gap-gutter-md"></div>
+    <footer class="flex items-center justify-end p-gutter-lg pt-0">
+      <button type="button" data-close-dialog="achievements-dialog" class="px-gutter-md py-gutter-sm rounded bg-royal-blue text-dark-on-primary-container border border-gold">
+        <span class="font-label text-label-lg uppercase">Close</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <script id="gokboru-core">
+    (function () {
+      const STORAGE_KEY = 'gokboru_power_state_v1';
+      let memoryFallback = null;
+
+      const LEVELS = {
+        karacahisa: { id: 'karacahisa', order: 1, chapter: 'Chapter I • 1288', name: 'Karacahisa Pass', shortName: 'I. Karacahisa', waves: 6, startGold: 320, bossName: 'Byzantine Castellanus', intro: 'Hold the rocky borderland pass of Karacahisa where the first frontier banner was raised.', objective: 'Survive 6 waves and defeat the Byzantine Castellanus.', dialogue: 'Osman Ghazi: "Hold the ridge, brothers. Karacahisa is the threshold of our destiny."' },
+        yenisahar: { id: 'yenisahar', order: 2, chapter: 'Chapter II • 1299', name: 'Yenisahar Plains', shortName: 'II. Yenisahar', waves: 7, startGold: 380, bossName: 'Raider Noyan', intro: 'Swift enemy horsemen sweep across the open plains toward the Yenisahar watchtowers.', objective: 'Intercept fast cavalry across 7 waves and defeat Raider Noyan.', dialogue: 'Osman Ghazi: "Crossbows to the front! No rider shall cross these fields."' },
+        bursa: { id: 'bursa', order: 3, chapter: 'Chapter III • 1326', name: 'Siege of Bursa', shortName: 'III. Bursa', waves: 8, startGold: 440, bossName: 'Garrison Commander', intro: 'Enemy columns push through the foothills of Uludag toward the fortified gates of Bursa.', objective: 'Defend the switchbacks for 8 waves and defeat the Garrison Commander.', dialogue: 'Osman Ghazi: "Bursa shall stand as our royal seat. Hold every stone."' },
+        iznik: { id: 'iznik', order: 4, chapter: 'Chapter IV • 1331', name: 'Iznik Lakefront', shortName: 'IV. Iznik', waves: 9, startGold: 500, bossName: 'Imperial Strategos', intro: 'Armored legions and siege engines advance along the causeways beside Lake Iznik.', objective: 'Shatter armored formations for 9 waves and defeat the Imperial Strategos.', dialogue: 'Osman Ghazi: "Unleash the alchemical fires of Iznik upon their shields!"' },
+        constantinople: { id: 'constantinople', order: 5, chapter: 'Chapter V • 1453', name: 'Walls of Constantinople', shortName: 'V. Constantinople', waves: 10, startGold: 650, bossName: 'Grand Praetorian', intro: 'The decisive imperial battle before the triple-tiered ramparts of Constantinople.', objective: 'Command all five bastions for 10 waves and defeat the Grand Praetorian.', dialogue: 'Osman Ghazi: "Sound the mehter! Every cannon and bow, fire as one!"' }
+      };
+
+      const RESEARCH = [
+        { id: 'composite_bows', name: 'Composite Bows', category: 'Archery', cost: 150, requires: null, desc: '+15% Karacahisa arrow damage.' },
+        { id: 'bodkin_arrows', name: 'Bodkin Arrows', category: 'Archery', cost: 260, requires: 'composite_bows', desc: '+15% Karacahisa attack range.' },
+        { id: 'steel_windlass', name: 'Steel Windlass', category: 'Crossbow', cost: 160, requires: null, desc: '+18% Yenisahar attack speed.' },
+        { id: 'reinforced_ramparts', name: 'Reinforced Ramparts', category: 'Fortification', cost: 180, requires: null, desc: '+5 Max Fortress Health in all battles.' },
+        { id: 'bursa_shields', name: 'Bursa Iron Shields', category: 'Fortification', cost: 280, requires: 'reinforced_ramparts', desc: '+20% Bursa damage & slow strength.' },
+        { id: 'refined_gunpowder', name: 'Refined Gunpowder', category: 'Siege', cost: 220, requires: null, desc: '+20% Iznik & Constantinople damage.' },
+        { id: 'imperial_mint', name: 'Imperial Mint', category: 'Economy', cost: 175, requires: null, desc: '+60 starting gold & +15% enemy coin spoils.' }
+      ];
+
+      const ACHIEVEMENTS = [
+        { id: 'first_victory', name: 'First Victory', desc: 'Win your first campaign battle.', reward: 150 },
+        { id: 'fortress_guardian', name: 'Fortress Guardian', desc: 'Complete a battle with 100% fortress health.', reward: 250 },
+        { id: 'master_strategist', name: 'Master Strategist', desc: 'Win a battle using at least 3 different tower types.', reward: 200 },
+        { id: 'boss_slayer', name: 'Boss Slayer', desc: 'Defeat a campaign boss.', reward: 250 },
+        { id: 'tower_master', name: 'Tower Master', desc: 'Upgrade any tower to Max Tier III.', reward: 180 },
+        { id: 'campaign_conqueror', name: 'Campaign Conqueror', desc: 'Complete all 5 campaign battles.', reward: 500 }
+      ];
+
+      function defaultState() {
+        return {
+          treasury: 300,
+          selectedLevel: 'karacahisa',
+          unlockedLevels: ['karacahisa'],
+          completedLevels: [],
+          levelStars: {},
+          selectedTowers: ['karacahisa', 'yenisahar', 'bursa', 'iznik', 'constantinople'],
+          research: [],
+          achievements: [],
+          hero: { rank: 1, xp: 0 },
+          settings: { sfxEnabled: true, sfxVolume: 80, showRanges: true, autoWave: false },
+          savedBattle: null,
+          lastBattleReport: null,
+          replays: {}
+        };
+      }
+
+      function loadState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            return Object.assign(defaultState(), parsed);
+          }
+        } catch (e) {}
+        return memoryFallback ? Object.assign(defaultState(), memoryFallback) : defaultState();
+      }
+
+      function saveState(state) {
+        memoryFallback = state;
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      const audio = {
+        ctx: null,
+        play(type) {
+          const s = loadState().settings;
+          if (!s.sfxEnabled || s.sfxVolume <= 0) return;
+          try {
+            if (!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+            const ctx = this.ctx;
+            if (ctx.state === 'suspended') ctx.resume();
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            const vol = (s.sfxVolume / 100) * 0.12;
+            const now = ctx.currentTime;
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            if (type === 'click') { osc.frequency.setValueAtTime(520, now); gain.gain.setValueAtTime(vol * 0.5, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08); osc.start(now); osc.stop(now + 0.08); }
+            else if (type === 'upgrade') { osc.frequency.setValueAtTime(440, now); osc.frequency.exponentialRampToValueAtTime(880, now + 0.18); gain.gain.setValueAtTime(vol, now); gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2); osc.start(now); osc.stop(now + 0.2); }
+          } catch (e) {}
+        }
+      };
+
+      window.Gokboru = { LEVELS, RESEARCH, ACHIEVEMENTS, loadState, saveState, defaultState, audio };
+    })();
+  </script>
+
+  <script>
+    (function () {
+      const { LEVELS, RESEARCH, ACHIEVEMENTS, loadState, saveState, defaultState, audio } = window.Gokboru;
+
+      function renderMenu() {
+        const state = loadState();
+        const highestId = state.unlockedLevels[state.unlockedLevels.length - 1] || 'karacahisa';
+        const lvl = LEVELS[highestId] || LEVELS.karacahisa;
+        const totalStars = Object.values(state.levelStars || {}).reduce((a, b) => a + b, 0);
+
+        document.getElementById('menu-frontier-label').textContent = `${lvl.name} • Ch. ${lvl.order}`;
+        document.getElementById('menu-stars').textContent = `${totalStars} / 15`;
+        document.getElementById('menu-treasury').textContent = state.treasury.toLocaleString();
+        document.getElementById('menu-levels-unlocked').textContent = `${state.unlockedLevels.length} / 5`;
+        document.getElementById('menu-achievements-count').textContent = `${state.achievements.length} / ${ACHIEVEMENTS.length}`;
+
+        const auraPct = 12 + (state.hero.rank - 1) * 6;
+        document.getElementById('hero-rank-label').textContent = `Rank ${state.hero.rank} • +${auraPct}% Aura`;
+        document.getElementById('modal-hero-subtitle').textContent = `Commander of the Frontier • Rank ${state.hero.rank}`;
+        document.getElementById('modal-hero-aura').textContent = `+${auraPct}% DMG`;
+
+        const trainBtn = document.getElementById('train-hero-btn');
+        const trainCost = state.hero.rank * 200;
+        if (state.hero.rank >= 5) {
+          trainBtn.textContent = 'Max Rank';
+          trainBtn.disabled = true;
+          document.getElementById('hero-train-desc').textContent = 'Osman Ghazi has reached Supreme Commander rank.';
+        } else {
+          trainBtn.textContent = `Train (${trainCost}g)`;
+          trainBtn.disabled = state.treasury < trainCost;
+          trainBtn.classList.toggle('opacity-50', state.treasury < trainCost);
+          document.getElementById('hero-train-desc').textContent = `Advance to Rank ${state.hero.rank + 1} (+${auraPct + 6}% Aura)`;
+        }
+
+        const resumeBtn = document.getElementById('resume-battle-btn');
+        const resumeLabel = document.getElementById('resume-battle-label');
+        const savedStatus = document.getElementById('saved-battle-status');
+        if (state.savedBattle && state.savedBattle.levelId) {
+          const savedLvl = LEVELS[state.savedBattle.levelId] || LEVELS.karacahisa;
+          resumeBtn.href = `../gameplay/Gameplay.html?level=${savedLvl.id}&resume=1`;
+          resumeLabel.textContent = 'Resume Battle';
+          savedStatus.textContent = `Saved Battle: ${savedLvl.name} (Wave ${state.savedBattle.wave}/${savedLvl.waves})`;
+        } else {
+          resumeBtn.href = `../gameplay/Gameplay.html?level=${lvl.id}`;
+          resumeLabel.textContent = 'Start Battle';
+          savedStatus.textContent = 'Ready to deploy to frontier';
+        }
+
+        // Settings fields
+        document.getElementById('setting-sfx-enabled').checked = state.settings.sfxEnabled;
+        document.getElementById('setting-sfx-volume').value = state.settings.sfxVolume;
+        document.getElementById('setting-show-ranges').checked = state.settings.showRanges;
+      }
+
+      function renderResearch() {
+        const state = loadState();
+        document.getElementById('research-treasury').textContent = `${state.treasury}g`;
+        const container = document.getElementById('research-list');
+        container.innerHTML = '';
+
+        RESEARCH.forEach((node) => {
+          const unlocked = state.research.includes(node.id);
+          const reqMet = !node.requires || state.research.includes(node.requires);
+          const canAfford = state.treasury >= node.cost;
+          const card = document.createElement('div');
+          card.className = `p-gutter-md rounded-lg border ${unlocked ? 'border-gold bg-royal-blue/60' : 'border-dark-outline-variant bg-dark-surface-container-low'} flex flex-col justify-between gap-gutter-sm`;
+
+          let btnHtml = '';
+          if (unlocked) {
+            btnHtml = `<span class="px-gutter-sm py-gutter-xs rounded bg-success text-on-success font-label text-label-sm uppercase self-start">Completed</span>`;
+          } else if (!reqMet) {
+            const reqName = RESEARCH.find((r) => r.id === node.requires)?.name || 'Prior Tech';
+            btnHtml = `<span class="px-gutter-sm py-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm uppercase self-start">Requires ${reqName}</span>`;
+          } else {
+            btnHtml = `<button type="button" data-research-id="${node.id}" class="research-buy-btn px-gutter-md py-gutter-xs rounded ${canAfford ? 'bg-gold text-dark-on-secondary hover:bg-gold-bright' : 'bg-dark-surface-container-high text-dark-outline cursor-not-allowed'} font-label text-label-sm uppercase self-start" ${canAfford ? '' : 'disabled'}>Research (${node.cost}g)</button>`;
+          }
+
+          card.innerHTML = `
+            <div>
+              <span class="font-label text-label-sm uppercase text-gold">${node.category}</span>
+              <h3 class="font-title text-title-md text-dark-on-surface">${node.name}</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">${node.desc}</p>
+            </div>
+            ${btnHtml}
+          `;
+          container.appendChild(card);
+        });
+
+        container.querySelectorAll('.research-buy-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.getAttribute('data-research-id');
+            const node = RESEARCH.find((r) => r.id === id);
+            const st = loadState();
+            if (!node || st.research.includes(id) || st.treasury < node.cost) return;
+            st.treasury -= node.cost;
+            st.research.push(id);
+            saveState(st);
+            audio.play('upgrade');
+            renderResearch();
+            renderMenu();
+          });
+        });
+      }
+
+      function renderAchievements() {
+        const state = loadState();
+        const container = document.getElementById('achievements-list');
+        container.innerHTML = '';
+        ACHIEVEMENTS.forEach((ach) => {
+          const unlocked = state.achievements.includes(ach.id);
+          const card = document.createElement('div');
+          card.className = `p-gutter-md rounded-lg border ${unlocked ? 'border-gold bg-royal-blue/60' : 'border-dark-outline-variant bg-dark-surface-container-low opacity-75'} flex items-start justify-between gap-gutter-sm`;
+          card.innerHTML = `
+            <div>
+              <h3 class="font-title text-title-md ${unlocked ? 'text-gold-bright' : 'text-dark-on-surface'}">${ach.name}</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant">${ach.desc}</p>
+              <span class="font-mono text-label-sm text-gold-bright mt-gutter-xs inline-block">+${ach.reward}g Reward</span>
+            </div>
+            <span class="material-symbols-outlined ${unlocked ? 'text-gold-bright' : 'text-dark-outline'}" style="font-variation-settings: 'FILL' 1;">${unlocked ? 'emoji_events' : 'lock'}</span>
+          `;
+          container.appendChild(card);
+        });
+      }
+
+      document.getElementById('open-settings-btn').addEventListener('click', () => { audio.play('click'); document.getElementById('settings-dialog').showModal(); });
+      document.getElementById('open-credits-btn').addEventListener('click', () => { audio.play('click'); document.getElementById('credits-dialog').showModal(); });
+      document.getElementById('open-commander-btn').addEventListener('click', () => { audio.play('click'); renderMenu(); document.getElementById('commander-dialog').showModal(); });
+      document.getElementById('inspect-hero-btn').addEventListener('click', () => { audio.play('click'); renderMenu(); document.getElementById('commander-dialog').showModal(); });
+      document.getElementById('open-research-btn').addEventListener('click', () => { audio.play('click'); renderResearch(); document.getElementById('research-dialog').showModal(); });
+      document.getElementById('open-achievements-btn').addEventListener('click', () => { audio.play('click'); renderAchievements(); document.getElementById('achievements-dialog').showModal(); });
+
+      document.getElementById('train-hero-btn').addEventListener('click', () => {
+        const st = loadState();
+        const cost = st.hero.rank * 200;
+        if (st.hero.rank < 5 && st.treasury >= cost) {
+          st.treasury -= cost;
+          st.hero.rank += 1;
+          saveState(st);
+          audio.play('upgrade');
+          renderMenu();
+        }
+      });
+
+      document.getElementById('save-settings-btn').addEventListener('click', () => {
+        const st = loadState();
+        st.settings.sfxEnabled = document.getElementById('setting-sfx-enabled').checked;
+        st.settings.sfxVolume = Number(document.getElementById('setting-sfx-volume').value);
+        st.settings.showRanges = document.getElementById('setting-show-ranges').checked;
+        saveState(st);
+        audio.play('click');
+        document.getElementById('settings-dialog').close();
+      });
+
+      document.getElementById('reset-save-btn').addEventListener('click', () => {
+        saveState(defaultState());
+        renderMenu();
+        document.getElementById('settings-dialog').close();
+      });
+
+      document.querySelectorAll('[data-close-dialog]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.getAttribute('data-close-dialog'));
+          if (target) target.close();
+        });
+      });
+
+      renderMenu();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "GOKBORU: THE POWER",
+  "description": "Ottoman Siege Strategy — Lead Osman Ghazi and five historic Anatolian bastions across mountain passes and imperial fortresses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

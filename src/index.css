@@ -1,0 +1,168 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-gold: #C89B3C;
+  --color-gold-bright: #F0BF5C;
+  --color-gold-dim: #7B5900;
+  --color-royal-blue: #102347;
+  --color-royal-blue-deep: #051A3E;
+  --color-stone-dark: #171C24;
+  --color-stone-mid: #252A33;
+  --color-stone-border: #44464E;
+  --color-success: #2E7D32;
+  --color-on-success: #FFFFFF;
+  --color-warning: #B58A2C;
+  --color-on-warning: #2A2A2A;
+  --color-danger: #BA1A1A;
+  --color-on-danger: #FFFFFF;
+
+  --color-dark-primary: #B5C6F3;
+  --color-dark-on-primary: #051A3E;
+  --color-dark-primary-container: #102347;
+  --color-dark-on-primary-container: #D9E2FF;
+  --color-dark-secondary: #F0BF5C;
+  --color-dark-on-secondary: #261900;
+  --color-dark-secondary-container: #5D4200;
+  --color-dark-on-secondary-container: #FFEFD6;
+  --color-dark-tertiary: #F3BB8F;
+  --color-dark-on-tertiary: #2F1500;
+  --color-dark-tertiary-container: #4A2807;
+  --color-dark-on-tertiary-container: #FFDCC3;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0F141C;
+  --color-dark-on-background: #DEE2EE;
+  --color-dark-surface: #0F141C;
+  --color-dark-surface-dim: #090E16;
+  --color-dark-surface-bright: #343943;
+  --color-dark-surface-container-lowest: #090E16;
+  --color-dark-surface-container-low: #171C24;
+  --color-dark-surface-container: #1B2028;
+  --color-dark-surface-container-high: #252A33;
+  --color-dark-surface-container-highest: #30353E;
+  --color-dark-on-surface: #DEE2EE;
+  --color-dark-surface-variant: #44464E;
+  --color-dark-on-surface-variant: #C5C6CF;
+  --color-dark-outline: #8F9099;
+  --color-dark-outline-variant: #44464E;
+
+  --font-display: "Alegreya", Georgia, serif;
+  --font-headline: "Alegreya", Georgia, serif;
+  --font-title: "Recursive", system-ui, sans-serif;
+  --font-body: "Recursive", system-ui, sans-serif;
+  --font-label: "Recursive", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 56px;
+    line-height: 62px;
+    letter-spacing: 1.5px;
+    font-weight: 800;
+  }
+  .text-display-lg-mobile {
+    font-size: 32px;
+    line-height: 38px;
+    letter-spacing: 0.75px;
+    font-weight: 800;
+  }
+  .text-display-md {
+    font-size: 40px;
+    line-height: 46px;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: 32px;
+    line-height: 38px;
+    letter-spacing: 0.25px;
+    font-weight: 700;
+  }
+  .text-headline-md {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+  .text-title-lg {
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0.1px;
+    font-weight: 600;
+  }
+  .text-body-lg {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+    font-weight: 400;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+  .text-label-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+  .text-mono-lg {
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+  .text-mono-md {
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.duration-state-change {
+  transition-duration: 100ms;
+}
+
+.ease-state-change {
+  transition-timing-function: ease-out;
+}
